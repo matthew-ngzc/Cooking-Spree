@@ -2,6 +2,13 @@
 
 Purpose: route an agent to the smallest document needed to work safely. These pages describe the checked-in app; source and Gradle configuration remain authoritative.
 
+- [Find the right guide](#find-the-right-guide)
+- [How it works: visual index](#how-it-works-visual-index)
+- [App in one paragraph](#app-in-one-paragraph)
+- [Repository map](#repository-map)
+
+## Find the right guide
+
 | Need | Read |
 | --- | --- |
 | Understand audience, product direction, online/offline boundaries, or platform scope | [product.md](product.md) |
@@ -19,6 +26,7 @@ Purpose: route an agent to the smallest document needed to work safely. These pa
 | Understand the accepted Android project directory name | [ADR 0005 — Android project directory](decisions/0005-android-project-directory.md) |
 | See the evidence behind the agent workflow | [research/matt-pocock-agentic-workflow.md](research/matt-pocock-agentic-workflow.md) |
 | Read the repository review, corrected against current code on 2026-10-01 | [reports/2026-09-21-repository-review.md](reports/2026-09-21-repository-review.md) |
+| Review the December 2026 Android audit and emulator evidence | [2026-12-13 Android audit](reports/2026-12-13-android-audit.md) |
 | Finish a change without leaving docs stale | [doc-maintenance.md](doc-maintenance.md) |
 
 ## How it works: visual index
